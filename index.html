@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <div class="todo">
+    <h1 class="todo__title">Todo list</h1>
+
+    <div class="todo__input-container">
+      <input type="text" class="todo__input" placeholder="Escribe tu tarea">
+      <button class="todo__add-btn">Agregar</button>
+    </div>
+
+    <div class="todo__content">
+      <div class="todo__stats">
+        <p class="todo__stat">Total: <span class="todo__total">0</span></p>
+        <p class="todo__stat">Completadas: <span class="todo__completed">0</span></p>
+      </div>
+
+      <div class="todo__container-list">
+        <div class="todo__header">
+          <span class="todo__header-id">Id</span>
+          <span class="todo__header-task">Tarea</span>
+        </div>
+        <ul class="todo__list"></ul>
+      </div>
+    </div>
+</div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
